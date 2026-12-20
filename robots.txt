@@ -1,0 +1,8 @@
+# thinkinglabs.academy
+# Every crawler is welcome, search engines and AI assistants alike.
+# This site is here to be found, read and quoted.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://thinkinglabs.academy/sitemap.xml
